@@ -17,7 +17,7 @@ most important: you adjust the methodology to the design, first need an instrume
 
 Uncertain things:
 * maybe I want more unique parts like a touchpad (that probably needs arduino)
-* maybe I want it more modular
+* maybe I want it to be more modular
 
 could be interesting analogue parts:
 * filter (more advanced circuit stuff)
