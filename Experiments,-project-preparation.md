@@ -15,6 +15,8 @@ design:
 * wood is always nice
 * has some interesting touches, like the rhythmically flashing light (pure data?)
 
+***
+
 Szilveszter Őry: Spherequencer
 
 [interactive instrument](https://www.behance.net/gallery/99775613/spherequencer-interactive-installation)
