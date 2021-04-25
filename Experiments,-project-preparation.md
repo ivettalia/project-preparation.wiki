@@ -3,6 +3,7 @@ brainstorm about design, fun additionals
 Playtronica or any touch sensor
 
 [playtronica](https://www.youtube.com/watch?v=pB5YI5oH6zg)
+* How it works[playtronica](https://www.youtube.com/watch?v=roop9hyP9zg)
 
 I am planning to add some kind of "playful" part
 
