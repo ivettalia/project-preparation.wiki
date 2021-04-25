@@ -12,7 +12,6 @@ I am planning to add some kind of "playful" part
 design:
 [miniMoog](https://www.youtube.com/watch?v=aLhOO-UiMg4)
 * this (circuit) design is quite boring, but the vintage outlook is appealing
-* wood is always nice
 * has some interesting touches, like the rhythmically flashing light (pure data?)
 
 ***
