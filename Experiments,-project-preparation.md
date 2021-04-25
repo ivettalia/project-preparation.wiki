@@ -1,0 +1,40 @@
+brainstorm about design, fun additionals
+***
+Playtronica or any touch sensor
+
+[playtronica](https://www.youtube.com/watch?v=pB5YI5oH6zg)
+
+I am planning to add some kind of "playful" part
+
+***
+
+design:
+[miniMoog](https://www.youtube.com/watch?v=aLhOO-UiMg4)
+* this design is quite boring, but the vintage outlook is appealing
+* wood is always nice
+
+Szilveszter Őry: Spherequencer
+
+[interactive instrument](https://www.behance.net/gallery/99775613/spherequencer-interactive-installation)
+
+Media Design diploma-work from 2018/2019
+* instrument with beads
+* interactive, audiovisual installation
+* inspiration: vinyl player
+* you can recreate drum sequences and loops
+
+***
+
+some interesting instruments:
+* [cave music](https://www.youtube.com/watch?v=vm1_aCjrC5o)
+* [theremin](https://www.youtube.com/watch?v=w5qf9O6c20o)
+* [dewanatron swarmatron](https://www.youtube.com/watch?v=iJyub78p924)
+* [Helmholtz vowel synthesizer](https://www.youtube.com/watch?v=_OdO8gWayjE)
+* [AudioCubes](https://www.youtube.com/watch?v=lgWjzhXYooA)
+
+***
+"Audio-visual" synths:
+
+Korg monologue [manual](https://cdn.korg.com/us/support/download/files/d05d6cb06052aed2b067eea2dfa4f7cd.pdf)
+
+
