@@ -26,6 +26,8 @@ Media Design master-project from 2019
 * inspiration: vinyl player
 * you can recreate drum sequences and loops
 
+[video](https://www.youtube.com/watch?v=xGIOvFmy_e0)
+
 ***
 
 some interesting instruments:
@@ -40,6 +42,7 @@ some interesting instruments:
 * [original audiovisual synth](https://www.youtube.com/watch?v=AMbeXafgcTk)
 * [visual synthesis with glitch box](https://www.youtube.com/watch?v=U-Bv4R5seSc)
 
+***
 
 Korg monologue [manual](https://cdn.korg.com/us/support/download/files/d05d6cb06052aed2b067eea2dfa4f7cd.pdf)
 * not actually audiovisual but has an interesting addition that most synths doesn't
