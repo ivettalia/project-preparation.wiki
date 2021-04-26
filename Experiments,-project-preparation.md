@@ -1,9 +1,13 @@
 brainstorm about design, fun additionals
 ***
-Playtronica or any touch sensor
+instruments with touch sensor:
 
 [playtronica](https://www.youtube.com/watch?v=pB5YI5oH6zg)
-* How it works[playtronica](https://www.youtube.com/watch?v=roop9hyP9zg)
+* How it works [playtronica](https://www.youtube.com/watch?v=roop9hyP9zg)
+
+* [dewanatron swarmatron](https://www.youtube.com/watch?v=iJyub78p924)
+
+* [AudioCubes](https://www.youtube.com/watch?v=lgWjzhXYooA)
 
 I am planning to add some kind of "playful" part
 
@@ -30,14 +34,6 @@ Media Design master-project from 2019
 
 ***
 
-some interesting instruments:
-* [cave music](https://www.youtube.com/watch?v=vm1_aCjrC5o)
-* [theremin](https://www.youtube.com/watch?v=w5qf9O6c20o)
-* [dewanatron swarmatron](https://www.youtube.com/watch?v=iJyub78p924)
-* [Helmholtz vowel synthesizer](https://www.youtube.com/watch?v=_OdO8gWayjE)
-* [AudioCubes](https://www.youtube.com/watch?v=lgWjzhXYooA)
-
-***
 "Audiovisual" synths:
 * [original audiovisual synth](https://www.youtube.com/watch?v=AMbeXafgcTk)
 * [visual synthesis with glitch box](https://www.youtube.com/watch?v=U-Bv4R5seSc)
@@ -51,6 +47,15 @@ Korg monologue [manual](https://cdn.korg.com/us/support/download/files/d05d6cb06
 ***
 * [Dato Duo](https://dato.mu/)
 * originally was designed for kids
+
+***
+
+some interesting instruments:
+* [cave music](https://www.youtube.com/watch?v=vm1_aCjrC5o)
+* [theremin](https://www.youtube.com/watch?v=w5qf9O6c20o)
+* [Helmholtz vowel synthesizer](https://www.youtube.com/watch?v=_OdO8gWayjE)
+
+
 
 
 
