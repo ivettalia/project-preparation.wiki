@@ -1,1 +1,7 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.soundonsound.com%2Freviews%2Fguide-modular-worlds&psig=AOvVaw39K045Zv9KbK1Wf3rFEVj4&ust=1620053152352000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDhsLeeq_ACFQAAAAAdAAAAABAU)
+![guide to modular words](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.soundonsound.com%2Freviews%2Fguide-modular-worlds&psig=AOvVaw39K045Zv9KbK1Wf3rFEVj4&ust=1620053152352000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDhsLeeq_ACFQAAAAAdAAAAABAU)
+
+[redesigned minimoog](https://www.youtube.com/watch?v=aLhOO-UiMg4)
+* modular synth
+* made out of potentiometers and an Arduino
+
+![modular synth 1.0](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FEurorack&psig=AOvVaw2wAv6DbnGP92NirED-fjTO&ust=1620060138599000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOiFvrq4q_ACFQAAAAAdAAAAABAE)
