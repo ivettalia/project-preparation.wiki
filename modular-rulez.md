@@ -8,3 +8,5 @@
 ![modular synth 1.0](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FEurorack&psig=AOvVaw2wAv6DbnGP92NirED-fjTO&ust=1620060138599000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOiFvrq4q_ACFQAAAAAdAAAAABAE)
 
 [how to make an oscillator](https://www.youtube.com/watch?v=QBatvo8bCa4)
+
+[let me explain](https://www.gear4music.com/news/article/Modular-Synthesizers-Beginners-Guide/7UA/2020-07-07)
