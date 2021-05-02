@@ -10,3 +10,5 @@
 [how to make an oscillator](https://www.youtube.com/watch?v=QBatvo8bCa4)
 
 [let me explain](https://www.gear4music.com/news/article/Modular-Synthesizers-Beginners-Guide/7UA/2020-07-07)
+
+[guide](https://www.gear4music.com/news/article/Modular-Synthesizers-Beginners-Guide/7UA/2020-07-07)
