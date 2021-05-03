@@ -12,3 +12,5 @@
 [let me explain](https://www.gear4music.com/news/article/Modular-Synthesizers-Beginners-Guide/7UA/2020-07-07)
 
 [guide](https://www.gear4music.com/news/article/Modular-Synthesizers-Beginners-Guide/7UA/2020-07-07)
+
+[Christophe Beck](https://www.youtube.com/watch?v=BD_uBLfysz0)
